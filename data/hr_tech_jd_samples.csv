@@ -1,0 +1,6 @@
+jd_id,job_title,required_skills,minimum_experience_years,education_requirement,job_description
+JD001,Junior NLP Engineer,Python;NLP;spaCy,1,B.Tech Computer Science,Build NLP pipelines and information extraction services.
+JD002,Data Analyst,SQL;Power BI;Excel,2,B.Sc Computer Science,Analyse business data and build dashboards.
+JD003,Backend Python Developer,Python;FastAPI;Docker,2,B.Tech Computer Science,Develop Python APIs and deploy containerised services.
+JD004,ML Engineer,Python;Machine Learning;Scikit-learn,3,M.Tech Computer Science,Train and evaluate machine learning models.
+JD005,Frontend Developer,JavaScript;Angular;HTML,1,B.E. Information Technology,Build responsive frontend applications.

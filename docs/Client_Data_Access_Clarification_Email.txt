@@ -1,0 +1,16 @@
+Subject: HireIQ HR Tech project: request for working data-pack access and evaluation clarifications
+
+Hello Team,
+
+I am working on the HireIQ HR Tech milestone. The three data-pack links provided for hr_tech_resumes.csv, hr_tech_jd_samples.csv and hr_tech_evaluation.json currently redirect to the candidate login/error page, so I cannot retrieve the official files.
+
+Could you please share working authenticated links or provide the three files directly? I have prepared a clearly labelled synthetic dataset for interim development only, but I will not treat it as official client data or claim acceptance performance from it.
+
+Could you also confirm:
+1. Whether synthetic data may be used for interim development while access is being resolved.
+2. The official 20-resume parser test set and field-level ground-truth labels.
+3. The 10 resume/JD evaluation pairs and recruiter scores, plus the required correlation metric/threshold.
+4. Accepted resume formats and rules for calculating experience, identifying skills/education/companies, and weighting JD-match scores.
+
+Thank you,
+[Your Name]

@@ -1,0 +1,211 @@
+resume_id,resume_text,name,email,phone,years_experience,skills,education,previous_companies
+HIR001,"Name: Aarav Sharma
+Email: candidate01@example.com
+Phone: +91-90000-00001
+Experience: 2 years
+Skills: Python, SQL, Machine Learning
+Education: B.Tech Computer Science
+Previous Company: Nova Systems",Aarav Sharma,candidate01@example.com,+91-90000-00001,2,Python;SQL;Machine Learning,B.Tech Computer Science,Nova Systems
+HIR002,"Name: Diya Patel
+Email: candidate02@example.com
+Phone: +91-90000-00002
+Experience: 3 years
+Skills: Java, Spring Boot, SQL
+Education: M.Tech Computer Science
+Previous Company: BluePeak Analytics",Diya Patel,candidate02@example.com,+91-90000-00002,3,Java;Spring Boot;SQL,M.Tech Computer Science,BluePeak Analytics
+HIR003,"Name: Rohan Mehta
+Email: candidate03@example.com
+Phone: +91-90000-00003
+Experience: 4 years
+Skills: Python, NLP, spaCy
+Education: B.Sc Computer Science
+Previous Company: Orbit Technologies",Rohan Mehta,candidate03@example.com,+91-90000-00003,4,Python;NLP;spaCy,B.Sc Computer Science,Orbit Technologies
+HIR004,"Name: Ananya Iyer
+Email: candidate04@example.com
+Phone: +91-90000-00004
+Experience: 5 years
+Skills: Excel, Power BI, SQL
+Education: MCA
+Previous Company: Cedar Labs",Ananya Iyer,candidate04@example.com,+91-90000-00004,5,Excel;Power BI;SQL,MCA,Cedar Labs
+HIR005,"Name: Karan Nair
+Email: candidate05@example.com
+Phone: +91-90000-00005
+Experience: 6 years
+Skills: Python, FastAPI, Docker
+Education: B.E. Information Technology
+Previous Company: Vertex Digital",Karan Nair,candidate05@example.com,+91-90000-00005,6,Python;FastAPI;Docker,B.E. Information Technology,Vertex Digital
+HIR006,"Name: Meera Rao
+Email: candidate06@example.com
+Phone: +91-90000-00006
+Experience: 7 years
+Skills: JavaScript, Angular, HTML
+Education: B.Tech Computer Science
+Previous Company: Nova Systems",Meera Rao,candidate06@example.com,+91-90000-00006,7,JavaScript;Angular;HTML,B.Tech Computer Science,Nova Systems
+HIR007,"Name: Arjun Menon
+Email: candidate07@example.com
+Phone: +91-90000-00007
+Experience: 1 years
+Skills: Python, Pandas, Scikit-learn
+Education: M.Tech Computer Science
+Previous Company: BluePeak Analytics",Arjun Menon,candidate07@example.com,+91-90000-00007,1,Python;Pandas;Scikit-learn,M.Tech Computer Science,BluePeak Analytics
+HIR008,"Name: Ishita Gupta
+Email: candidate08@example.com
+Phone: +91-90000-00008
+Experience: 2 years
+Skills: C++, Data Structures, Algorithms
+Education: B.Sc Computer Science
+Previous Company: Orbit Technologies",Ishita Gupta,candidate08@example.com,+91-90000-00008,2,C++;Data Structures;Algorithms,B.Sc Computer Science,Orbit Technologies
+HIR009,"Name: Vikram Shah
+Email: candidate09@example.com
+Phone: +91-90000-00009
+Experience: 3 years
+Skills: AWS, Docker, Kubernetes
+Education: MCA
+Previous Company: Cedar Labs",Vikram Shah,candidate09@example.com,+91-90000-00009,3,AWS;Docker;Kubernetes,MCA,Cedar Labs
+HIR010,"Name: Nisha Reddy
+Email: candidate10@example.com
+Phone: +91-90000-00010
+Experience: 4 years
+Skills: Python, TensorFlow, Computer Vision
+Education: B.E. Information Technology
+Previous Company: Vertex Digital",Nisha Reddy,candidate10@example.com,+91-90000-00010,4,Python;TensorFlow;Computer Vision,B.E. Information Technology,Vertex Digital
+HIR011,"Name: Kabir Das
+Email: candidate11@example.com
+Phone: +91-90000-00011
+Experience: 5 years
+Skills: Python, SQL, Machine Learning
+Education: B.Tech Computer Science
+Previous Company: Nova Systems",Kabir Das,candidate11@example.com,+91-90000-00011,5,Python;SQL;Machine Learning,B.Tech Computer Science,Nova Systems
+HIR012,"Name: Sana Khan
+Email: candidate12@example.com
+Phone: +91-90000-00012
+Experience: 6 years
+Skills: Java, Spring Boot, SQL
+Education: M.Tech Computer Science
+Previous Company: BluePeak Analytics",Sana Khan,candidate12@example.com,+91-90000-00012,6,Java;Spring Boot;SQL,M.Tech Computer Science,BluePeak Analytics
+HIR013,"Name: Aditya Joshi
+Email: candidate13@example.com
+Phone: +91-90000-00013
+Experience: 7 years
+Skills: Python, NLP, spaCy
+Education: B.Sc Computer Science
+Previous Company: Orbit Technologies",Aditya Joshi,candidate13@example.com,+91-90000-00013,7,Python;NLP;spaCy,B.Sc Computer Science,Orbit Technologies
+HIR014,"Name: Priya Nambiar
+Email: candidate14@example.com
+Phone: +91-90000-00014
+Experience: 1 years
+Skills: Excel, Power BI, SQL
+Education: MCA
+Previous Company: Cedar Labs",Priya Nambiar,candidate14@example.com,+91-90000-00014,1,Excel;Power BI;SQL,MCA,Cedar Labs
+HIR015,"Name: Rahul Verma
+Email: candidate15@example.com
+Phone: +91-90000-00015
+Experience: 2 years
+Skills: Python, FastAPI, Docker
+Education: B.E. Information Technology
+Previous Company: Vertex Digital",Rahul Verma,candidate15@example.com,+91-90000-00015,2,Python;FastAPI;Docker,B.E. Information Technology,Vertex Digital
+HIR016,"Name: Tara Bose
+Email: candidate16@example.com
+Phone: +91-90000-00016
+Experience: 3 years
+Skills: JavaScript, Angular, HTML
+Education: B.Tech Computer Science
+Previous Company: Nova Systems",Tara Bose,candidate16@example.com,+91-90000-00016,3,JavaScript;Angular;HTML,B.Tech Computer Science,Nova Systems
+HIR017,"Name: Dev Malhotra
+Email: candidate17@example.com
+Phone: +91-90000-00017
+Experience: 4 years
+Skills: Python, Pandas, Scikit-learn
+Education: M.Tech Computer Science
+Previous Company: BluePeak Analytics",Dev Malhotra,candidate17@example.com,+91-90000-00017,4,Python;Pandas;Scikit-learn,M.Tech Computer Science,BluePeak Analytics
+HIR018,"Name: Neha Pillai
+Email: candidate18@example.com
+Phone: +91-90000-00018
+Experience: 5 years
+Skills: C++, Data Structures, Algorithms
+Education: B.Sc Computer Science
+Previous Company: Orbit Technologies",Neha Pillai,candidate18@example.com,+91-90000-00018,5,C++;Data Structures;Algorithms,B.Sc Computer Science,Orbit Technologies
+HIR019,"Name: Siddharth Jain
+Email: candidate19@example.com
+Phone: +91-90000-00019
+Experience: 6 years
+Skills: AWS, Docker, Kubernetes
+Education: MCA
+Previous Company: Cedar Labs",Siddharth Jain,candidate19@example.com,+91-90000-00019,6,AWS;Docker;Kubernetes,MCA,Cedar Labs
+HIR020,"Name: Kavya Rao
+Email: candidate20@example.com
+Phone: +91-90000-00020
+Experience: 7 years
+Skills: Python, TensorFlow, Computer Vision
+Education: B.E. Information Technology
+Previous Company: Vertex Digital",Kavya Rao,candidate20@example.com,+91-90000-00020,7,Python;TensorFlow;Computer Vision,B.E. Information Technology,Vertex Digital
+HIR021,"Name: Manav Kapoor
+Email: candidate21@example.com
+Phone: +91-90000-00021
+Experience: 1 years
+Skills: Python, SQL, Machine Learning
+Education: B.Tech Computer Science
+Previous Company: Nova Systems",Manav Kapoor,candidate21@example.com,+91-90000-00021,1,Python;SQL;Machine Learning,B.Tech Computer Science,Nova Systems
+HIR022,"Name: Aditi Sen
+Email: candidate22@example.com
+Phone: +91-90000-00022
+Experience: 2 years
+Skills: Java, Spring Boot, SQL
+Education: M.Tech Computer Science
+Previous Company: BluePeak Analytics",Aditi Sen,candidate22@example.com,+91-90000-00022,2,Java;Spring Boot;SQL,M.Tech Computer Science,BluePeak Analytics
+HIR023,"Name: Yash Kulkarni
+Email: candidate23@example.com
+Phone: +91-90000-00023
+Experience: 3 years
+Skills: Python, NLP, spaCy
+Education: B.Sc Computer Science
+Previous Company: Orbit Technologies",Yash Kulkarni,candidate23@example.com,+91-90000-00023,3,Python;NLP;spaCy,B.Sc Computer Science,Orbit Technologies
+HIR024,"Name: Riya Thomas
+Email: candidate24@example.com
+Phone: +91-90000-00024
+Experience: 4 years
+Skills: Excel, Power BI, SQL
+Education: MCA
+Previous Company: Cedar Labs",Riya Thomas,candidate24@example.com,+91-90000-00024,4,Excel;Power BI;SQL,MCA,Cedar Labs
+HIR025,"Name: Varun Bhat
+Email: candidate25@example.com
+Phone: +91-90000-00025
+Experience: 5 years
+Skills: Python, FastAPI, Docker
+Education: B.E. Information Technology
+Previous Company: Vertex Digital",Varun Bhat,candidate25@example.com,+91-90000-00025,5,Python;FastAPI;Docker,B.E. Information Technology,Vertex Digital
+HIR026,"Name: Mira Sethi
+Email: candidate26@example.com
+Phone: +91-90000-00026
+Experience: 6 years
+Skills: JavaScript, Angular, HTML
+Education: B.Tech Computer Science
+Previous Company: Nova Systems",Mira Sethi,candidate26@example.com,+91-90000-00026,6,JavaScript;Angular;HTML,B.Tech Computer Science,Nova Systems
+HIR027,"Name: Aman Roy
+Email: candidate27@example.com
+Phone: +91-90000-00027
+Experience: 7 years
+Skills: Python, Pandas, Scikit-learn
+Education: M.Tech Computer Science
+Previous Company: BluePeak Analytics",Aman Roy,candidate27@example.com,+91-90000-00027,7,Python;Pandas;Scikit-learn,M.Tech Computer Science,BluePeak Analytics
+HIR028,"Name: Ira Krishnan
+Email: candidate28@example.com
+Phone: +91-90000-00028
+Experience: 1 years
+Skills: C++, Data Structures, Algorithms
+Education: B.Sc Computer Science
+Previous Company: Orbit Technologies",Ira Krishnan,candidate28@example.com,+91-90000-00028,1,C++;Data Structures;Algorithms,B.Sc Computer Science,Orbit Technologies
+HIR029,"Name: Neil D'Souza
+Email: candidate29@example.com
+Phone: +91-90000-00029
+Experience: 2 years
+Skills: AWS, Docker, Kubernetes
+Education: MCA
+Previous Company: Cedar Labs",Neil D'Souza,candidate29@example.com,+91-90000-00029,2,AWS;Docker;Kubernetes,MCA,Cedar Labs
+HIR030,"Name: Sara Mathew
+Email: candidate30@example.com
+Phone: +91-90000-00030
+Experience: 3 years
+Skills: Python, TensorFlow, Computer Vision
+Education: B.E. Information Technology
+Previous Company: Vertex Digital",Sara Mathew,candidate30@example.com,+91-90000-00030,3,Python;TensorFlow;Computer Vision,B.E. Information Technology,Vertex Digital

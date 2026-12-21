@@ -1,0 +1,102 @@
+{
+  "dataset_notice": "Entirely fictional synthetic data created for development practice; not supplied by HireIQ or Cynaris Solutions.",
+  "split": {
+    "development_resume_ids": [
+      "HIR001",
+      "HIR002",
+      "HIR003",
+      "HIR004",
+      "HIR005",
+      "HIR006",
+      "HIR007",
+      "HIR008",
+      "HIR009",
+      "HIR010"
+    ],
+    "held_out_parser_test_resume_ids": [
+      "HIR011",
+      "HIR012",
+      "HIR013",
+      "HIR014",
+      "HIR015",
+      "HIR016",
+      "HIR017",
+      "HIR018",
+      "HIR019",
+      "HIR020",
+      "HIR021",
+      "HIR022",
+      "HIR023",
+      "HIR024",
+      "HIR025",
+      "HIR026",
+      "HIR027",
+      "HIR028",
+      "HIR029",
+      "HIR030"
+    ]
+  },
+  "evaluation_note": "CSV structured columns are reference labels. Use resume_text only as model input. Report metrics on held-out IDs only after running the notebook. Synthetic labels do not establish real-world performance.",
+  "jd_pairs": [
+    {
+      "pair_id": "PAIR01",
+      "resume_id": "HIR011",
+      "jd_id": "JD001",
+      "illustrative_human_score": 58
+    },
+    {
+      "pair_id": "PAIR02",
+      "resume_id": "HIR012",
+      "jd_id": "JD002",
+      "illustrative_human_score": 71
+    },
+    {
+      "pair_id": "PAIR03",
+      "resume_id": "HIR013",
+      "jd_id": "JD003",
+      "illustrative_human_score": 84
+    },
+    {
+      "pair_id": "PAIR04",
+      "resume_id": "HIR014",
+      "jd_id": "JD004",
+      "illustrative_human_score": 47
+    },
+    {
+      "pair_id": "PAIR05",
+      "resume_id": "HIR015",
+      "jd_id": "JD005",
+      "illustrative_human_score": 60
+    },
+    {
+      "pair_id": "PAIR06",
+      "resume_id": "HIR016",
+      "jd_id": "JD001",
+      "illustrative_human_score": 73
+    },
+    {
+      "pair_id": "PAIR07",
+      "resume_id": "HIR017",
+      "jd_id": "JD002",
+      "illustrative_human_score": 86
+    },
+    {
+      "pair_id": "PAIR08",
+      "resume_id": "HIR018",
+      "jd_id": "JD003",
+      "illustrative_human_score": 49
+    },
+    {
+      "pair_id": "PAIR09",
+      "resume_id": "HIR019",
+      "jd_id": "JD004",
+      "illustrative_human_score": 62
+    },
+    {
+      "pair_id": "PAIR10",
+      "resume_id": "HIR020",
+      "jd_id": "JD005",
+      "illustrative_human_score": 75
+    }
+  ]
+}
