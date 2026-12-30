@@ -1,0 +1,357 @@
+{
+  "HIR011": {
+    "name": "Neel Patel",
+    "email": "neel.patel@example.com",
+    "phone": "+91-00000-00011",
+    "years_experience": 4.5,
+    "skills": [
+      "Python",
+      "FastAPI",
+      "Flask",
+      "PostgreSQL",
+      "Docker",
+      "Git"
+    ],
+    "education": "B.Tech Information Systems, Eastgate University, 2020",
+    "previous_companies": [
+      "APIWorks",
+      "FinLoop"
+    ]
+  },
+  "HIR012": {
+    "name": "Priya Sen",
+    "email": "priya.sen@example.com",
+    "phone": "+91-00000-00012",
+    "years_experience": 3.2,
+    "skills": [
+      "Python",
+      "Pandas",
+      "spaCy",
+      "NER",
+      "Information Extraction"
+    ],
+    "education": "M.Sc. Computational Linguistics, Eastern Institute, 2021",
+    "previous_companies": [
+      "LexiTech",
+      "PeopleParse"
+    ]
+  },
+  "HIR013": {
+    "name": "Arjun Kulkarni",
+    "email": "arjun.kulkarni@example.com",
+    "phone": "+91-00000-00013",
+    "years_experience": 2.2,
+    "skills": [
+      "SQL",
+      "Excel",
+      "Power BI",
+      "Tableau",
+      "Statistics"
+    ],
+    "education": "B.Com Business Analytics, Cityline University, 2023",
+    "previous_companies": [
+      "RetailMetrics"
+    ]
+  },
+  "HIR014": {
+    "name": "Nisha Thomas",
+    "email": "nisha.thomas@example.com",
+    "phone": "+91-00000-00014",
+    "years_experience": 5.5,
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "Deep Learning",
+      "PyTorch",
+      "MLOps"
+    ],
+    "education": "M.S. Computer Science, Hillview University, 2020",
+    "previous_companies": [
+      "NeuronWorks",
+      "AsterAI"
+    ]
+  },
+  "HIR015": {
+    "name": "Dev Malhotra",
+    "email": "dev.malhotra@example.com",
+    "phone": "+91-00000-00015",
+    "years_experience": 1.0,
+    "skills": [
+      "Python",
+      "HTML",
+      "CSS",
+      "Flask",
+      "SQLite"
+    ],
+    "education": "BCA, Sunrise College, 2024",
+    "previous_companies": [
+      "DevNest"
+    ]
+  },
+  "HIR016": {
+    "name": "Ira Chatterjee",
+    "email": "ira.chatterjee@example.com",
+    "phone": "+91-00000-00016",
+    "years_experience": 8.0,
+    "skills": [
+      "Python",
+      "SQL",
+      "AWS",
+      "Spark",
+      "Kafka",
+      "Data Engineering"
+    ],
+    "education": "M.Tech Computer Science, National Digital University, 2017",
+    "previous_companies": [
+      "StreamGrid",
+      "Lakehouse Labs"
+    ]
+  },
+  "HIR017": {
+    "name": "Yash Verma",
+    "email": "yash.verma@example.com",
+    "phone": "+91-00000-00017",
+    "years_experience": 3.8,
+    "skills": [
+      "Python",
+      "Scikit-learn",
+      "NLP",
+      "TF-IDF",
+      "Cosine Similarity"
+    ],
+    "education": "B.Tech Artificial Intelligence, Oakridge Institute, 2021",
+    "previous_companies": [
+      "TalentLens",
+      "RankRight"
+    ]
+  },
+  "HIR018": {
+    "name": "Maya Krishnan",
+    "email": "maya.krishnan@example.com",
+    "phone": "+91-00000-00018",
+    "years_experience": 2.7,
+    "skills": [
+      "Python",
+      "REST APIs",
+      "Django",
+      "PostgreSQL",
+      "Redis"
+    ],
+    "education": "B.E. Software Engineering, Bluebell University, 2022",
+    "previous_companies": [
+      "PeopleCloud"
+    ]
+  },
+  "HIR019": {
+    "name": "Aditya Bose",
+    "email": "aditya.bose@example.com",
+    "phone": "+91-00000-00019",
+    "years_experience": 4.2,
+    "skills": [
+      "Python",
+      "Linux",
+      "OpenCV",
+      "Computer Vision",
+      "C++"
+    ],
+    "education": "M.Sc. Computer Applications, Horizon University, 2021",
+    "previous_companies": [
+      "EdgePixel",
+      "Robotics Bay"
+    ]
+  },
+  "HIR020": {
+    "name": "Zoya Ali",
+    "email": "zoya.ali@example.com",
+    "phone": "+91-00000-00020",
+    "years_experience": 1.8,
+    "skills": [
+      "Python",
+      "Pandas",
+      "NLP",
+      "Regex",
+      "Text Cleaning"
+    ],
+    "education": "B.Tech Information Technology, Silver Oak University, 2023",
+    "previous_companies": [
+      "WordWise"
+    ]
+  },
+  "HIR021": {
+    "name": "Karan Shah",
+    "email": "karan.shah@example.com",
+    "phone": "+91-00000-00021",
+    "years_experience": 6.5,
+    "skills": [
+      "Python",
+      "FastAPI",
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "CI/CD"
+    ],
+    "education": "B.Tech Computer Science, Westbridge Institute, 2019",
+    "previous_companies": [
+      "DeployIQ",
+      "CloudAxis"
+    ]
+  },
+  "HIR022": {
+    "name": "Riya Pillai",
+    "email": "riya.pillai@example.com",
+    "phone": "+91-00000-00022",
+    "years_experience": 2.4,
+    "skills": [
+      "Python",
+      "TensorFlow",
+      "Keras",
+      "OpenCV",
+      "Data Augmentation"
+    ],
+    "education": "B.E. Biomedical Engineering, Coastal Tech University, 2022",
+    "previous_companies": [
+      "MedVision"
+    ]
+  },
+  "HIR023": {
+    "name": "Siddharth Roy",
+    "email": "siddharth.roy@example.com",
+    "phone": "+91-00000-00023",
+    "years_experience": 3.1,
+    "skills": [
+      "SQL",
+      "Java",
+      "AWS",
+      "Spring Boot",
+      "Microservices"
+    ],
+    "education": "B.Tech Computer Science, Pioneer University, 2022",
+    "previous_companies": [
+      "CoreStack",
+      "FinLoop"
+    ]
+  },
+  "HIR024": {
+    "name": "Leela Reddy",
+    "email": "leela.reddy@example.com",
+    "phone": "+91-00000-00024",
+    "years_experience": 5.0,
+    "skills": [
+      "Python",
+      "HuggingFace",
+      "RAG",
+      "LLMs",
+      "LangChain",
+      "Vector Databases"
+    ],
+    "education": "M.Tech AI, Summit Institute of Technology, 2020",
+    "previous_companies": [
+      "AnswerFoundry",
+      "CognitiveStack"
+    ]
+  },
+  "HIR025": {
+    "name": "Om Prakash",
+    "email": "om.prakash@example.com",
+    "phone": "+91-00000-00025",
+    "years_experience": 0.5,
+    "skills": [
+      "Python",
+      "SQL",
+      "Matplotlib",
+      "Excel"
+    ],
+    "education": "B.Sc. Mathematics, Newtown College, 2025",
+    "previous_companies": []
+  },
+  "HIR026": {
+    "name": "Farah Qureshi",
+    "email": "farah.qureshi@example.com",
+    "phone": "+91-00000-00026",
+    "years_experience": 4.8,
+    "skills": [
+      "Python",
+      "FastAPI",
+      "spaCy",
+      "NER",
+      "Transformers",
+      "Pydantic"
+    ],
+    "education": "MCA, Crescent Technical University, 2020",
+    "previous_companies": [
+      "ResumePilot",
+      "PeopleParse"
+    ]
+  },
+  "HIR027": {
+    "name": "Manav Sethi",
+    "email": "manav.sethi@example.com",
+    "phone": "+91-00000-00027",
+    "years_experience": 2.9,
+    "skills": [
+      "Python",
+      "Pandas",
+      "Scikit-learn",
+      "XGBoost",
+      "SHAP"
+    ],
+    "education": "B.Tech Data Science, Tech Valley University, 2022",
+    "previous_companies": [
+      "RiskSignal"
+    ]
+  },
+  "HIR028": {
+    "name": "Aditi Ghosh",
+    "email": "aditi.ghosh@example.com",
+    "phone": "+91-00000-00028",
+    "years_experience": 7.2,
+    "skills": [
+      "Python",
+      "SQL",
+      "AWS",
+      "Spark",
+      "Airflow",
+      "Snowflake"
+    ],
+    "education": "M.S. Data Science, Metro Research Institute, 2018",
+    "previous_companies": [
+      "DataHarbor",
+      "Northstar Data"
+    ]
+  },
+  "HIR029": {
+    "name": "Rahul Bhat",
+    "email": "rahul.bhat@example.com",
+    "phone": "+91-00000-00029",
+    "years_experience": 3.6,
+    "skills": [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "Docker",
+      "NLP"
+    ],
+    "education": "B.E. Computer Science, Ridgeway Engineering College, 2021",
+    "previous_companies": [
+      "APIWorks",
+      "HireFlow"
+    ]
+  },
+  "HIR030": {
+    "name": "Simran Gill",
+    "email": "simran.gill@example.com",
+    "phone": "+91-00000-00030",
+    "years_experience": 1.3,
+    "skills": [
+      "Python",
+      "Pandas",
+      "Scikit-learn",
+      "NLP",
+      "TF-IDF"
+    ],
+    "education": "B.Tech Computer Science, Springvale University, 2024",
+    "previous_companies": [
+      "MatchCraft"
+    ]
+  }
+}

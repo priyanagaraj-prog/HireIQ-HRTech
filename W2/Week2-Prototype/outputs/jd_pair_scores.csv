@@ -1,0 +1,11 @@
+resume_id,jd_id,job_title,system_score,human_score,matched_skills,missing_skills
+HIR012,JD001,Junior NLP Engineer,58.0,96,Python|spaCy,NLP|Regex|FastAPI
+HIR017,JD001,Junior NLP Engineer,58.0,88,Python|NLP,spaCy|Regex|FastAPI
+HIR008,JD001,Junior NLP Engineer,30.0,24,,Python|NLP|spaCy|Regex|FastAPI
+HIR007,JD002,Machine Learning Engineer,82.67,94,Python|Scikit-learn|Feature Engineering|MLflow,PyTorch
+HIR014,JD002,Machine Learning Engineer,54.0,91,Python|PyTorch,Scikit-learn|Feature Engineering|MLflow
+HIR013,JD003,Data Engineer,22.67,18,SQL,Python|Spark|Airflow|AWS|ETL
+HIR028,JD003,Data Engineer,78.33,98,Python|SQL|Spark|Airflow|AWS,ETL
+HIR024,JD004,Generative AI Engineer,100.0,99,Python|LLMs|RAG|HuggingFace|Vector Databases|LangChain,
+HIR029,JD005,Backend API Developer,76.67,95,Python|FastAPI|PostgreSQL|Docker,REST APIs|Git
+HIR003,JD005,Backend API Developer,53.33,52,Docker|REST APIs,Python|FastAPI|PostgreSQL|Git

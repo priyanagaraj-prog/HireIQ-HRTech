@@ -1,0 +1,7 @@
+Neel Patel
+Email: neel.patel@example.com
+Phone: +91-00000-00011
+Professional Summary: Candidate with 4.5 years of professional experience.
+Skills: Python, FastAPI, Flask, PostgreSQL, Docker, Git.
+Education: B.Tech Information Systems, Eastgate University, 2020.
+Previous Companies: APIWorks, FinLoop.

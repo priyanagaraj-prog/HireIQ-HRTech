@@ -1,0 +1,7 @@
+Farah Qureshi
+Email: farah.qureshi@example.com
+Phone: +91-00000-00026
+Professional Summary: Candidate with 4.8 years of professional experience.
+Skills: Python, spaCy, Transformers, NER, FastAPI, Pydantic.
+Education: MCA, Crescent Technical University, 2020.
+Previous Companies: ResumePilot, PeopleParse.

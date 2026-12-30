@@ -1,0 +1,9 @@
+{
+  "data_notice": "All candidate names, example.com email addresses, placeholder phone numbers, companies, institutions, resumes, job descriptions and labels in this pack are fictional and created for learning/demo purposes. They are not client-provided data or real applicant records.",
+  "parser_test_count": 20,
+  "parser_all_fields_f1_above_0_85": true,
+  "jd_pair_count": 10,
+  "spearman_rho": 0.8814630383360937,
+  "pearson_r": 0.8496801279293487,
+  "correlation_is_illustrative_only": true
+}

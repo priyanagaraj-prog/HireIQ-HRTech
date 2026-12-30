@@ -1,0 +1,2 @@
+# Data provenance
+All included candidate resumes, job descriptions, ground-truth labels and illustrative human ratings are synthetic learning data. They are not official HireIQ HR Tech or Cynaris Solutions records and contain fictional names and placeholder contact details. The source pack notes that the 20-resume test labels were generated with the synthetic records and the ten human-score references are illustrative, not recruiter judgments. Do not claim official acceptance from these results.

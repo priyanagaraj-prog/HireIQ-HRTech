@@ -1,0 +1,1 @@
+Verified locally: pytest 2 passed; FastAPI TestClient checks: /health 200, /parse-resume 200, /match-resume 200, /job-descriptions 200 (5 JDs). Run `python evaluate.py` to regenerate metrics.

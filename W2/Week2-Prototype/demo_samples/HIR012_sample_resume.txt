@@ -1,0 +1,7 @@
+Priya Sen
+Email: priya.sen@example.com
+Phone: +91-00000-00012
+Professional Summary: Candidate with 3.2 years of professional experience.
+Skills: Python, spaCy, NER, Information Extraction, Pandas.
+Education: M.Sc. Computational Linguistics, Eastern Institute, 2021.
+Previous Companies: LexiTech, PeopleParse.

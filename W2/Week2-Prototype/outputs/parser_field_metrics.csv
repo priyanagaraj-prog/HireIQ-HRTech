@@ -1,0 +1,8 @@
+field,precision,recall,f1,test_resumes
+name,1.0,1.0,1.0,20
+email,1.0,1.0,1.0,20
+phone,1.0,1.0,1.0,20
+years_experience,1.0,1.0,1.0,20
+skills,1.0,1.0,1.0,20
+education,1.0,1.0,1.0,20
+previous_companies,1.0,1.0,1.0,20

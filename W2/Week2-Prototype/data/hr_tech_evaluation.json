@@ -1,0 +1,498 @@
+{
+  "dataset_name": "HireIQ HR Tech Synthetic Evaluation Pack",
+  "version": "1.0",
+  "synthetic_data_notice": "All candidate names, example.com email addresses, placeholder phone numbers, companies, institutions, resumes, job descriptions and labels in this pack are fictional and created for learning/demo purposes. They are not client-provided data or real applicant records.",
+  "evaluation_protocol": {
+    "resume_parser": {
+      "development_resume_ids": [
+        "HIR001",
+        "HIR002",
+        "HIR003",
+        "HIR004",
+        "HIR005",
+        "HIR006",
+        "HIR007",
+        "HIR008",
+        "HIR009",
+        "HIR010"
+      ],
+      "test_resume_ids": [
+        "HIR011",
+        "HIR012",
+        "HIR013",
+        "HIR014",
+        "HIR015",
+        "HIR016",
+        "HIR017",
+        "HIR018",
+        "HIR019",
+        "HIR020",
+        "HIR021",
+        "HIR022",
+        "HIR023",
+        "HIR024",
+        "HIR025",
+        "HIR026",
+        "HIR027",
+        "HIR028",
+        "HIR029",
+        "HIR030"
+      ],
+      "test_resume_count": 20,
+      "fields": [
+        "name",
+        "email",
+        "phone",
+        "years_experience",
+        "skills",
+        "education",
+        "previous_companies"
+      ],
+      "metric": "Compute precision, recall and F1 per field by comparing parser predictions with the ground-truth values below. Define matching/normalisation rules before scoring."
+    },
+    "jd_match_scorer": {
+      "human_scored_pair_count": 10,
+      "score_scale": "0-100; higher means stronger relevance",
+      "metric": "Compare model scores with human reference scores using Spearman rank correlation and Pearson correlation. This small synthetic set is for workflow testing, not evidence of real-world validity."
+    }
+  },
+  "resume_ground_truth": [
+    {
+      "resume_id": "HIR011",
+      "name": "Neel Patel",
+      "email": "neel.patel@example.com",
+      "phone": "+91-00000-00011",
+      "years_experience": 4.5,
+      "skills": [
+        "Python",
+        "FastAPI",
+        "Flask",
+        "PostgreSQL",
+        "Docker",
+        "Git"
+      ],
+      "education": "B.Tech Information Systems, Eastgate University, 2020",
+      "previous_companies": [
+        "APIWorks",
+        "FinLoop"
+      ]
+    },
+    {
+      "resume_id": "HIR012",
+      "name": "Priya Sen",
+      "email": "priya.sen@example.com",
+      "phone": "+91-00000-00012",
+      "years_experience": 3.2,
+      "skills": [
+        "Python",
+        "spaCy",
+        "NER",
+        "Information Extraction",
+        "Pandas"
+      ],
+      "education": "M.Sc. Computational Linguistics, Eastern Institute, 2021",
+      "previous_companies": [
+        "LexiTech",
+        "PeopleParse"
+      ]
+    },
+    {
+      "resume_id": "HIR013",
+      "name": "Arjun Kulkarni",
+      "email": "arjun.kulkarni@example.com",
+      "phone": "+91-00000-00013",
+      "years_experience": 2.2,
+      "skills": [
+        "SQL",
+        "Power BI",
+        "Tableau",
+        "Excel",
+        "Statistics"
+      ],
+      "education": "B.Com Business Analytics, Cityline University, 2023",
+      "previous_companies": [
+        "RetailMetrics"
+      ]
+    },
+    {
+      "resume_id": "HIR014",
+      "name": "Nisha Thomas",
+      "email": "nisha.thomas@example.com",
+      "phone": "+91-00000-00014",
+      "years_experience": 5.5,
+      "skills": [
+        "Python",
+        "Machine Learning",
+        "Deep Learning",
+        "PyTorch",
+        "MLOps"
+      ],
+      "education": "M.S. Computer Science, Hillview University, 2020",
+      "previous_companies": [
+        "NeuronWorks",
+        "AsterAI"
+      ]
+    },
+    {
+      "resume_id": "HIR015",
+      "name": "Dev Malhotra",
+      "email": "dev.malhotra@example.com",
+      "phone": "+91-00000-00015",
+      "years_experience": 1.0,
+      "skills": [
+        "Python",
+        "Flask",
+        "SQLite",
+        "HTML",
+        "CSS"
+      ],
+      "education": "BCA, Sunrise College, 2024",
+      "previous_companies": [
+        "DevNest"
+      ]
+    },
+    {
+      "resume_id": "HIR016",
+      "name": "Ira Chatterjee",
+      "email": "ira.chatterjee@example.com",
+      "phone": "+91-00000-00016",
+      "years_experience": 8.0,
+      "skills": [
+        "Python",
+        "Spark",
+        "Kafka",
+        "AWS",
+        "Data Engineering",
+        "SQL"
+      ],
+      "education": "M.Tech Computer Science, National Digital University, 2017",
+      "previous_companies": [
+        "StreamGrid",
+        "Lakehouse Labs"
+      ]
+    },
+    {
+      "resume_id": "HIR017",
+      "name": "Yash Verma",
+      "email": "yash.verma@example.com",
+      "phone": "+91-00000-00017",
+      "years_experience": 3.8,
+      "skills": [
+        "Python",
+        "Scikit-learn",
+        "NLP",
+        "TF-IDF",
+        "Cosine Similarity"
+      ],
+      "education": "B.Tech Artificial Intelligence, Oakridge Institute, 2021",
+      "previous_companies": [
+        "TalentLens",
+        "RankRight"
+      ]
+    },
+    {
+      "resume_id": "HIR018",
+      "name": "Maya Krishnan",
+      "email": "maya.krishnan@example.com",
+      "phone": "+91-00000-00018",
+      "years_experience": 2.7,
+      "skills": [
+        "Python",
+        "Django",
+        "PostgreSQL",
+        "REST APIs",
+        "Redis"
+      ],
+      "education": "B.E. Software Engineering, Bluebell University, 2022",
+      "previous_companies": [
+        "PeopleCloud"
+      ]
+    },
+    {
+      "resume_id": "HIR019",
+      "name": "Aditya Bose",
+      "email": "aditya.bose@example.com",
+      "phone": "+91-00000-00019",
+      "years_experience": 4.2,
+      "skills": [
+        "C++",
+        "Python",
+        "Linux",
+        "Computer Vision",
+        "OpenCV"
+      ],
+      "education": "M.Sc. Computer Applications, Horizon University, 2021",
+      "previous_companies": [
+        "EdgePixel",
+        "Robotics Bay"
+      ]
+    },
+    {
+      "resume_id": "HIR020",
+      "name": "Zoya Ali",
+      "email": "zoya.ali@example.com",
+      "phone": "+91-00000-00020",
+      "years_experience": 1.8,
+      "skills": [
+        "Python",
+        "Pandas",
+        "NLP",
+        "Text Cleaning",
+        "Regex"
+      ],
+      "education": "B.Tech Information Technology, Silver Oak University, 2023",
+      "previous_companies": [
+        "WordWise"
+      ]
+    },
+    {
+      "resume_id": "HIR021",
+      "name": "Karan Shah",
+      "email": "karan.shah@example.com",
+      "phone": "+91-00000-00021",
+      "years_experience": 6.5,
+      "skills": [
+        "Python",
+        "AWS",
+        "Kubernetes",
+        "Docker",
+        "FastAPI",
+        "CI/CD"
+      ],
+      "education": "B.Tech Computer Science, Westbridge Institute, 2019",
+      "previous_companies": [
+        "DeployIQ",
+        "CloudAxis"
+      ]
+    },
+    {
+      "resume_id": "HIR022",
+      "name": "Riya Pillai",
+      "email": "riya.pillai@example.com",
+      "phone": "+91-00000-00022",
+      "years_experience": 2.4,
+      "skills": [
+        "Python",
+        "TensorFlow",
+        "Keras",
+        "Data Augmentation",
+        "OpenCV"
+      ],
+      "education": "B.E. Biomedical Engineering, Coastal Tech University, 2022",
+      "previous_companies": [
+        "MedVision"
+      ]
+    },
+    {
+      "resume_id": "HIR023",
+      "name": "Siddharth Roy",
+      "email": "siddharth.roy@example.com",
+      "phone": "+91-00000-00023",
+      "years_experience": 3.1,
+      "skills": [
+        "Java",
+        "SQL",
+        "Spring Boot",
+        "Microservices",
+        "AWS"
+      ],
+      "education": "B.Tech Computer Science, Pioneer University, 2022",
+      "previous_companies": [
+        "CoreStack",
+        "FinLoop"
+      ]
+    },
+    {
+      "resume_id": "HIR024",
+      "name": "Leela Reddy",
+      "email": "leela.reddy@example.com",
+      "phone": "+91-00000-00024",
+      "years_experience": 5.0,
+      "skills": [
+        "Python",
+        "RAG",
+        "LLMs",
+        "Vector Databases",
+        "LangChain",
+        "HuggingFace"
+      ],
+      "education": "M.Tech AI, Summit Institute of Technology, 2020",
+      "previous_companies": [
+        "AnswerFoundry",
+        "CognitiveStack"
+      ]
+    },
+    {
+      "resume_id": "HIR025",
+      "name": "Om Prakash",
+      "email": "om.prakash@example.com",
+      "phone": "+91-00000-00025",
+      "years_experience": 0.5,
+      "skills": [
+        "Python",
+        "SQL",
+        "Excel",
+        "Matplotlib"
+      ],
+      "education": "B.Sc. Mathematics, Newtown College, 2025",
+      "previous_companies": []
+    },
+    {
+      "resume_id": "HIR026",
+      "name": "Farah Qureshi",
+      "email": "farah.qureshi@example.com",
+      "phone": "+91-00000-00026",
+      "years_experience": 4.8,
+      "skills": [
+        "Python",
+        "spaCy",
+        "Transformers",
+        "NER",
+        "FastAPI",
+        "Pydantic"
+      ],
+      "education": "MCA, Crescent Technical University, 2020",
+      "previous_companies": [
+        "ResumePilot",
+        "PeopleParse"
+      ]
+    },
+    {
+      "resume_id": "HIR027",
+      "name": "Manav Sethi",
+      "email": "manav.sethi@example.com",
+      "phone": "+91-00000-00027",
+      "years_experience": 2.9,
+      "skills": [
+        "Python",
+        "Scikit-learn",
+        "Pandas",
+        "XGBoost",
+        "SHAP"
+      ],
+      "education": "B.Tech Data Science, Tech Valley University, 2022",
+      "previous_companies": [
+        "RiskSignal"
+      ]
+    },
+    {
+      "resume_id": "HIR028",
+      "name": "Aditi Ghosh",
+      "email": "aditi.ghosh@example.com",
+      "phone": "+91-00000-00028",
+      "years_experience": 7.2,
+      "skills": [
+        "Python",
+        "SQL",
+        "Airflow",
+        "Spark",
+        "Snowflake",
+        "AWS"
+      ],
+      "education": "M.S. Data Science, Metro Research Institute, 2018",
+      "previous_companies": [
+        "DataHarbor",
+        "Northstar Data"
+      ]
+    },
+    {
+      "resume_id": "HIR029",
+      "name": "Rahul Bhat",
+      "email": "rahul.bhat@example.com",
+      "phone": "+91-00000-00029",
+      "years_experience": 3.6,
+      "skills": [
+        "Python",
+        "FastAPI",
+        "NLP",
+        "Docker",
+        "PostgreSQL"
+      ],
+      "education": "B.E. Computer Science, Ridgeway Engineering College, 2021",
+      "previous_companies": [
+        "APIWorks",
+        "HireFlow"
+      ]
+    },
+    {
+      "resume_id": "HIR030",
+      "name": "Simran Gill",
+      "email": "simran.gill@example.com",
+      "phone": "+91-00000-00030",
+      "years_experience": 1.3,
+      "skills": [
+        "Python",
+        "NLP",
+        "TF-IDF",
+        "Pandas",
+        "Scikit-learn"
+      ],
+      "education": "B.Tech Computer Science, Springvale University, 2024",
+      "previous_companies": [
+        "MatchCraft"
+      ]
+    }
+  ],
+  "human_scored_jd_pairs": [
+    {
+      "resume_id": "HIR012",
+      "jd_id": "JD001",
+      "human_score": 96,
+      "rationale": "Strong NLP, spaCy, NER and Python alignment with relevant experience."
+    },
+    {
+      "resume_id": "HIR017",
+      "jd_id": "JD001",
+      "human_score": 88,
+      "rationale": "Strong Python, NLP and text similarity skills; less direct spaCy/API evidence."
+    },
+    {
+      "resume_id": "HIR008",
+      "jd_id": "JD001",
+      "human_score": 24,
+      "rationale": "Primarily frontend development; limited overlap with required NLP skills."
+    },
+    {
+      "resume_id": "HIR007",
+      "jd_id": "JD002",
+      "human_score": 94,
+      "rationale": "Strong Python, Scikit-learn, XGBoost and feature engineering alignment."
+    },
+    {
+      "resume_id": "HIR014",
+      "jd_id": "JD002",
+      "human_score": 91,
+      "rationale": "Strong ML and deep learning experience with Python and PyTorch."
+    },
+    {
+      "resume_id": "HIR013",
+      "jd_id": "JD003",
+      "human_score": 18,
+      "rationale": "Analytics and BI background with limited data engineering stack overlap."
+    },
+    {
+      "resume_id": "HIR028",
+      "jd_id": "JD003",
+      "human_score": 98,
+      "rationale": "Strong Python, SQL, Spark, Airflow and cloud data engineering alignment."
+    },
+    {
+      "resume_id": "HIR024",
+      "jd_id": "JD004",
+      "human_score": 99,
+      "rationale": "Direct LLM, RAG, vector database and HuggingFace skill alignment."
+    },
+    {
+      "resume_id": "HIR029",
+      "jd_id": "JD005",
+      "human_score": 95,
+      "rationale": "Strong FastAPI, Python, PostgreSQL and Docker alignment."
+    },
+    {
+      "resume_id": "HIR003",
+      "jd_id": "JD005",
+      "human_score": 52,
+      "rationale": "Backend development experience, but primarily Java/Spring rather than Python/FastAPI."
+    }
+  ]
+}
