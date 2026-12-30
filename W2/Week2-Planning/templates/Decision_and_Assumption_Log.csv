@@ -1,0 +1,7 @@
+Item,Current assumption,Decision / response,Confirmed by,Date,Status
+Seven fields,Awaiting mentor field list,,,Pending
+Parser test data,20 labelled held-out resumes available,,,Pending
+File formats,Text PDF and DOCX first; OCR pending,,,Pending
+JD scoring,Human rubric and correlation threshold pending,,,Pending
+Demo samples,Synthetic or approved de-identified,,,Pending
+Deployment,Local API unless otherwise requested,,,Pending

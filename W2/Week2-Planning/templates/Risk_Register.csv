@@ -1,0 +1,11 @@
+ID,Risk,Impact,Mitigation / next step,Owner,Status
+R1,Unclear seven-field definitions,Inconsistent labels and unreliable F1,"Agree field dictionary, examples, types and missing-value rules",Mentor / HR product lead,Open
+R2,Small or unrepresentative test set,Results may not generalize across formats and roles,Review coverage; document gaps; request larger validation set,HR lead / mentor,Open
+R3,Scanned or poorly formatted resumes,Text extraction may fail,Start with text PDF/DOCX; OCR only with approval,Technical lead,Open
+R4,Ambiguous or missing information,False positives and false negatives,Return null/uncertain; preserve evidence; review errors,Parser developer / HR reviewer,Open
+R5,Inconsistent human JD ratings,Correlation may reflect reviewer disagreement,Shared rubric; two reviewers if possible; reconcile scores,Recruiter / HR lead,Open
+R6,Bias or misuse of match score,Unfair or automated hiring decisions,Only job-related evidence; explanations; human review,HR lead / mentor,Open
+R7,Candidate-data privacy,Exposure or unnecessary retention of personal data,Synthetic/approved data; no raw-text logs; delete temp files,Data owner / security,Open
+R8,Limited budget / hosting,Paid models or hosting may be infeasible,Use local open-source baseline; approve costs first,Mentor / technical lead,Open
+R9,API upload reliability,Corrupt/oversized files may fail unsafely,"Type/size validation, exception handling, tests, cleanup",API developer,Open
+R10,Unconfirmed scope / acceptance,Work may be judged against unclear criteria,Written mentor confirmation and decision log,Mentor / sponsor,Open
