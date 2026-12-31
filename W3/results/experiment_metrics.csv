@@ -1,0 +1,20 @@
+field,precision,recall,f1,exact_match,experiment
+name,0.5,0.5,0.5,0.5,E1 pretrained en_core_web_sm
+previous_companies,0.047,0.1,0.063,0.0,E1 pretrained en_core_web_sm
+name,0.714,0.5,0.588,0.5,E2 custom spaCy NER (train R001-R010)
+skills,0.848,0.905,0.876,0.2,E2 custom spaCy NER (train R001-R010)
+previous_companies,0.778,0.7,0.737,0.6,E2 custom spaCy NER (train R001-R010)
+name,1.0,1.0,1.0,1.0,E3 spaCy matcher + rules
+email,1.0,1.0,1.0,1.0,E3 spaCy matcher + rules
+phone,1.0,1.0,1.0,1.0,E3 spaCy matcher + rules
+years_experience,1.0,1.0,1.0,1.0,E3 spaCy matcher + rules
+skills,1.0,1.0,1.0,1.0,E3 spaCy matcher + rules
+education,1.0,1.0,1.0,1.0,E3 spaCy matcher + rules
+previous_companies,1.0,1.0,1.0,1.0,E3 spaCy matcher + rules
+name,0.833,0.833,0.833,0.833,E4 rules on new layouts (stress)
+email,1.0,1.0,1.0,1.0,E4 rules on new layouts (stress)
+phone,1.0,0.667,0.8,0.667,E4 rules on new layouts (stress)
+years_experience,1.0,0.833,0.909,0.833,E4 rules on new layouts (stress)
+skills,1.0,0.833,0.909,0.833,E4 rules on new layouts (stress)
+education,1.0,0.8,0.889,0.833,E4 rules on new layouts (stress)
+previous_companies,1.0,0.714,0.833,0.667,E4 rules on new layouts (stress)

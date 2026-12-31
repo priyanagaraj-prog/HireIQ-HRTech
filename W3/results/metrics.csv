@@ -1,0 +1,22 @@
+field,precision,recall,f1,exact_match,split
+name,1.0,1.0,1.0,1.0,dev (R001-R010)
+email,1.0,1.0,1.0,1.0,dev (R001-R010)
+phone,1.0,1.0,1.0,1.0,dev (R001-R010)
+years_experience,1.0,1.0,1.0,1.0,dev (R001-R010)
+skills,1.0,1.0,1.0,1.0,dev (R001-R010)
+education,1.0,1.0,1.0,1.0,dev (R001-R010)
+previous_companies,1.0,1.0,1.0,1.0,dev (R001-R010)
+name,1.0,1.0,1.0,1.0,test (R011-R020)
+email,1.0,1.0,1.0,1.0,test (R011-R020)
+phone,1.0,1.0,1.0,1.0,test (R011-R020)
+years_experience,1.0,1.0,1.0,1.0,test (R011-R020)
+skills,1.0,1.0,1.0,1.0,test (R011-R020)
+education,1.0,1.0,1.0,1.0,test (R011-R020)
+previous_companies,1.0,1.0,1.0,1.0,test (R011-R020)
+name,1.0,1.0,1.0,1.0,all 20
+email,1.0,1.0,1.0,1.0,all 20
+phone,1.0,1.0,1.0,1.0,all 20
+years_experience,1.0,1.0,1.0,1.0,all 20
+skills,1.0,1.0,1.0,1.0,all 20
+education,1.0,1.0,1.0,1.0,all 20
+previous_companies,1.0,1.0,1.0,1.0,all 20

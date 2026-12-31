@@ -1,0 +1,446 @@
+[
+  {
+    "experiment": "E1 pretrained en_core_web_sm",
+    "run_utc": "2026-12-31T14:39:57+00:00",
+    "data_sha256": "4604cf55aadf52561aea16c110df0b2d289fb8a0afaa22b69700acdc5e398fde",
+    "n_eval": 10,
+    "seed": 42,
+    "spacy": "3.8.21",
+    "settings": "defaults",
+    "f1": {
+      "name": 0.5,
+      "previous_companies": 0.063
+    },
+    "errors": [
+      {
+        "resume_id": "R012",
+        "field": "name",
+        "predicted": "Thornton India",
+        "truth": "Suresh Babu"
+      },
+      {
+        "resume_id": "R014",
+        "field": "name",
+        "predicted": "Android Dev - Paytm",
+        "truth": "Aditya Ghosh"
+      },
+      {
+        "resume_id": "R016",
+        "field": "name",
+        "predicted": "Kumar Patel",
+        "truth": "Sanjay Kumar Patel"
+      },
+      {
+        "resume_id": "R019",
+        "field": "name",
+        "predicted": "Swati Joshi\nswati.joshi.pm@gmail.com\n9654321087",
+        "truth": "Swati Joshi"
+      },
+      {
+        "resume_id": "R020",
+        "field": "name",
+        "predicted": "Kiran Reddy Palakurthi\nkiran.palakurthi@gmail.com",
+        "truth": "Kiran Reddy Palakurthi"
+      },
+      {
+        "resume_id": "R011",
+        "field": "previous_companies",
+        "predicted": [
+          "HRIS",
+          "HRBP - Deloitte",
+          "SAP SuccessFactors",
+          "Performance Management"
+        ],
+        "truth": "Deloitte India, Ernst & Young"
+      },
+      {
+        "resume_id": "R012",
+        "field": "previous_companies",
+        "predicted": [
+          "suresh.babu.fin@gmail.com",
+          "Audit & Taxation\nCA",
+          "Osmania University",
+          "Partner - PKF India"
+        ],
+        "truth": "PKF India, Grant Thornton India"
+      },
+      {
+        "resume_id": "R013",
+        "field": "previous_companies",
+        "predicted": [
+          "Machine Learning Engineer",
+          "IIT Madras",
+          "ML Engineer",
+          "Ola Electric",
+          "Computer Vision"
+        ],
+        "truth": "Ola Electric, DRDO"
+      },
+      {
+        "resume_id": "R014",
+        "field": "previous_companies",
+        "predicted": [
+          "aditya.ghosh.dev@gmail.com",
+          "Android",
+          "CSE",
+          "Jadavpur University",
+          "Android SDK"
+        ],
+        "truth": "Paytm, Swiggy"
+      },
+      {
+        "resume_id": "R015",
+        "field": "previous_companies",
+        "predicted": [
+          "B.Tech Computer Science",
+          "GCP",
+          "Kubernetes",
+          "Terraform"
+        ],
+        "truth": "Microsoft India, Rackspace"
+      },
+      {
+        "resume_id": "R016",
+        "field": "previous_companies",
+        "predicted": [
+          "CBAP Certified\nMBA Business Analytics",
+          "ISB Hyderabad",
+          "Reliance",
+          "Skills: Business Analysis",
+          "SQL",
+          "BRD",
+          "UAT"
+        ],
+        "truth": "Mindtree, Reliance"
+      },
+      {
+        "resume_id": "R017",
+        "field": "previous_companies",
+        "predicted": [
+          "Brand Identity\nB.Des Visual Communication, Srishti Institute",
+          "Designer - Ogilvy India",
+          "Designer - JWT",
+          "InDesign",
+          "Figma"
+        ],
+        "truth": "Ogilvy India, JWT India"
+      },
+      {
+        "resume_id": "R018",
+        "field": "previous_companies",
+        "predicted": [
+          "Backend Engineer"
+        ],
+        "truth": "Razorpay, PhonePe"
+      },
+      {
+        "resume_id": "R019",
+        "field": "previous_companies",
+        "predicted": [
+          "Digital Marketing",
+          "PGDM Marketing",
+          "SEM"
+        ],
+        "truth": "Nykaa, Myntra"
+      },
+      {
+        "resume_id": "R020",
+        "field": "previous_companies",
+        "predicted": [
+          "Data Engineer",
+          "Big Data\nM.Tech Data Science",
+          "IIIT Hyderabad",
+          "Data Engineer - Tata Consultancy Services",
+          "SQL"
+        ],
+        "truth": "Mu Sigma, TCS"
+      }
+    ]
+  },
+  {
+    "experiment": "E2 custom spaCy NER (train R001-R010)",
+    "run_utc": "2026-12-31T14:39:57+00:00",
+    "data_sha256": "4604cf55aadf52561aea16c110df0b2d289fb8a0afaa22b69700acdc5e398fde",
+    "n_eval": 10,
+    "seed": 42,
+    "spacy": "3.8.21",
+    "settings": "epochs=60, dropout=0.2",
+    "f1": {
+      "name": 0.588,
+      "skills": 0.876,
+      "previous_companies": 0.737
+    },
+    "errors": [
+      {
+        "resume_id": "R013",
+        "field": "name",
+        "predicted": "",
+        "truth": "Nisha Pillai"
+      },
+      {
+        "resume_id": "R016",
+        "field": "name",
+        "predicted": "Sanjay Kumar",
+        "truth": "Sanjay Kumar Patel"
+      },
+      {
+        "resume_id": "R017",
+        "field": "name",
+        "predicted": "",
+        "truth": "Lakshmi Devi Ramanathan"
+      },
+      {
+        "resume_id": "R019",
+        "field": "name",
+        "predicted": "",
+        "truth": "Swati Joshi"
+      },
+      {
+        "resume_id": "R020",
+        "field": "name",
+        "predicted": "Kiran Reddy",
+        "truth": "Kiran Reddy Palakurthi"
+      },
+      {
+        "resume_id": "R011",
+        "field": "skills",
+        "predicted": [
+          "HRIS",
+          "XLRI Jamshedpur",
+          "SAP SuccessFactors",
+          "Talent Acquisition",
+          "Performance Management",
+          "Employee Engagement",
+          "Labour"
+        ],
+        "truth": "HRIS, SAP SuccessFactors, Talent Acquisition, Performance Management, Employee Engagement, Labour Law"
+      },
+      {
+        "resume_id": "R012",
+        "field": "skills",
+        "predicted": [
+          "Audit",
+          "Income Tax",
+          "GST",
+          "IFRS",
+          "Financial Reporting"
+        ],
+        "truth": "Statutory Audit, Income Tax, GST, Transfer Pricing, IFRS, Financial Reporting"
+      },
+      {
+        "resume_id": "R015",
+        "field": "skills",
+        "predicted": [
+          "AWS Certified",
+          "NIT Trichy",
+          "AWS",
+          "Azure",
+          "GCP",
+          "Kubernetes",
+          "Terraform",
+          "Microservices",
+          "Python",
+          "Architecture Design"
+        ],
+        "truth": "AWS, Azure, GCP, Kubernetes, Terraform, Microservices, Python, Architecture Design"
+      },
+      {
+        "resume_id": "R016",
+        "field": "skills",
+        "predicted": [
+          "CBAP Certified",
+          "ISB Hyderabad",
+          "SQL",
+          "Tableau",
+          "Power BI",
+          "Process Mapping",
+          "BRD",
+          "UAT",
+          "Agile"
+        ],
+        "truth": "Business Analysis, SQL, Tableau, Power BI, Process Mapping, BRD, UAT, Agile"
+      },
+      {
+        "resume_id": "R017",
+        "field": "skills",
+        "predicted": [
+          "Communication",
+          "Srishti Institute",
+          "Adobe Illustrator",
+          "Photoshop",
+          "InDesign",
+          "Figma",
+          "After Effects"
+        ],
+        "truth": "Adobe Illustrator, Photoshop, InDesign, Figma, After Effects, Brand Strategy"
+      },
+      {
+        "resume_id": "R018",
+        "field": "skills",
+        "predicted": [
+          "Node.js",
+          "BITS Pilani",
+          "Express",
+          "PostgreSQL",
+          "MongoDB",
+          "Redis",
+          "GraphQL",
+          "Microservices",
+          "Docker",
+          "AWS Lambda"
+        ],
+        "truth": "Node.js, Express, PostgreSQL, MongoDB, Redis, GraphQL, Microservices, Docker, AWS Lambda"
+      },
+      {
+        "resume_id": "R019",
+        "field": "skills",
+        "predicted": [
+          "MICA Ahmedabad",
+          "SEO",
+          "SEM",
+          "Google Ads",
+          "Meta Ads",
+          "Analytics",
+          "Content Strategy"
+        ],
+        "truth": "Performance Marketing, SEO, SEM, Google Ads, Meta Ads, Analytics, Content Strategy"
+      },
+      {
+        "resume_id": "R020",
+        "field": "skills",
+        "predicted": [
+          "IIIT Hyderabad",
+          "Kafka",
+          "Airflow",
+          "Hive",
+          "Python",
+          "SQL",
+          "AWS Glue",
+          "dbt",
+          "Databricks"
+        ],
+        "truth": "Apache Spark, Kafka, Airflow, Hive, Python, SQL, AWS Glue, dbt, Databricks"
+      },
+      {
+        "resume_id": "R011",
+        "field": "previous_companies",
+        "predicted": [
+          "Young"
+        ],
+        "truth": "Deloitte India, Ernst & Young"
+      },
+      {
+        "resume_id": "R012",
+        "field": "previous_companies",
+        "predicted": [
+          "PKF India",
+          "Grant",
+          "India"
+        ],
+        "truth": "PKF India, Grant Thornton India"
+      },
+      {
+        "resume_id": "R013",
+        "field": "previous_companies",
+        "predicted": [
+          "Electric",
+          "DRDO"
+        ],
+        "truth": "Ola Electric, DRDO"
+      },
+      {
+        "resume_id": "R020",
+        "field": "previous_companies",
+        "predicted": [],
+        "truth": "Mu Sigma, TCS"
+      }
+    ]
+  },
+  {
+    "experiment": "E3 spaCy matcher + rules",
+    "run_utc": "2026-12-31T14:39:57+00:00",
+    "data_sha256": "4604cf55aadf52561aea16c110df0b2d289fb8a0afaa22b69700acdc5e398fde",
+    "n_eval": 10,
+    "seed": 42,
+    "spacy": "3.8.21",
+    "settings": "defaults",
+    "f1": {
+      "name": 1.0,
+      "email": 1.0,
+      "phone": 1.0,
+      "years_experience": 1.0,
+      "skills": 1.0,
+      "education": 1.0,
+      "previous_companies": 1.0
+    },
+    "errors": []
+  },
+  {
+    "experiment": "E4 rules on new layouts (stress)",
+    "run_utc": "2026-12-31T14:39:57+00:00",
+    "data_sha256": "52c4bc2fd79e1ba00781289e03105f67cb9aa537d9e16688488fff352bd6baa8",
+    "n_eval": 6,
+    "seed": 42,
+    "spacy": "3.8.21",
+    "settings": "defaults",
+    "f1": {
+      "name": 0.833,
+      "email": 1.0,
+      "phone": 0.8,
+      "years_experience": 0.909,
+      "skills": 0.909,
+      "education": 0.889,
+      "previous_companies": 0.833
+    },
+    "errors": [
+      {
+        "resume_id": "S02",
+        "field": "name",
+        "predicted": "Resume",
+        "truth": "Arun Prakash"
+      },
+      {
+        "resume_id": "S01",
+        "field": "phone",
+        "predicted": "",
+        "truth": "+91 98765 43210"
+      },
+      {
+        "resume_id": "S04",
+        "field": "phone",
+        "predicted": "",
+        "truth": "09887766554"
+      },
+      {
+        "resume_id": "S04",
+        "field": "years_experience",
+        "predicted": null,
+        "truth": "6"
+      },
+      {
+        "resume_id": "S04",
+        "field": "skills",
+        "predicted": [],
+        "truth": "Cisco, Routing, Firewalls"
+      },
+      {
+        "resume_id": "S02",
+        "field": "education",
+        "predicted": "",
+        "truth": "Bachelor of Engineering, Anna University, 2019"
+      },
+      {
+        "resume_id": "S03",
+        "field": "previous_companies",
+        "predicted": [],
+        "truth": "Fractal Analytics"
+      },
+      {
+        "resume_id": "S05",
+        "field": "previous_companies",
+        "predicted": [],
+        "truth": "Sutherland"
+      }
+    ]
+  }
+]
